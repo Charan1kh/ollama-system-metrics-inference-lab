@@ -12,8 +12,7 @@ A zero-dependency, single-page local telemetry and inference benchmark dashboard
 
 ### Windows
 Double-click `start_windows.bat` or run:
-```bat
-python collector.py
+```bat python collector.py```
 
 ## Windows CPU & Motherboard Sensors (LibreHardwareMonitor)
 
