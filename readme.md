@@ -7,6 +7,7 @@ A zero-dependency, single-page local telemetry and inference benchmark dashboard
 - **Hardware Thermals & Allocation Splits:** Real-time GPU core temp, board power, memory controller saturation, expandable per-core CPU load, and Ollama vs. System/Other Apps RAM & VRAM breakdowns.
 - **Inference Throughput Probe:** Measure generation speed (`TG tok/s`), prompt prefill (`PP tok/s`), `TTFT`, and estimated memory bandwidth (`GB/s`) with CSV export.
 - **Cross-Platform Bridge (`collector.py`):** Lightweight Python 3 HTTP server with optional LibreHardwareMonitor (`:8085`) integration for Windows CPU package temps, Vcore, and motherboard thermals.
+<img width="1894" height="1079" alt="image" src="https://github.com/user-attachments/assets/6bf1f15a-8a07-4b2a-8160-be3c2a7767af" />
 
 ## Quick Start
 
